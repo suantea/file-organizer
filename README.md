@@ -1,5 +1,7 @@
 # file-organizer · 一键归档散乱文件
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.8%2B-3776ab.svg) [![CI](https://github.com/suantea/file-organizer/actions/workflows/test.yml/badge.svg)](https://github.com/suantea/file-organizer/actions/workflows/test.yml) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
 > 把「桌面/下载/收件箱」里堆成山的文件，按规则自动归档到干净的子目录。
 > **默认只预览、不动文件；确认无误加 `--apply` 才执行；一条命令就能撤销。**
 
