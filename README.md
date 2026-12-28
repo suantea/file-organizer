@@ -77,6 +77,24 @@ python3 tests/test_organize.py
 
 ---
 
+## 本地示例
+
+仓库没有内置可直接运行的散乱文件，因为不想把你机器上的真实文件打进公开仓库。你可以照下面两步在本地造一个迷你沙盒：
+
+```bash
+# 1. 造一批“桌面/下载”式的散乱文件
+mkdir demo-organizer && cd demo-organizer
+touch 年度总结.pdf 会议记录.docx 现场照片.png 产品演示.mp4 合同.zip 数据.csv 备份.tar.gz
+
+# 2. 预览、归档、撤销
+python3 <path-to>/organize.py .
+python3 <path-to>/organize.py . --apply
+python3 <path-to>/organize.py --undo 已归档/_organize-manifest.json
+```
+
+跑完你会看到：`已归档/` 下按 文档 / 图片 / 音视频 / 压缩包 / 表格 / 代码 / 其它 分好，`_organize-manifest.json` 记录每一步，撤销即可还原。
+
+
 ## 更多作品
 
 本仓库是 [suantea 作品集](https://suantea.github.io/portfolio/) 的一部分。
